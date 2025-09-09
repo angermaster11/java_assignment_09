@@ -1,6 +1,6 @@
 # JAVA ASSIGNMENT - 09
 
-## Question 1
+## Question 1 -- only one testcase pass here so u can use ur code 
 ```java
 import java.util.*;
 
